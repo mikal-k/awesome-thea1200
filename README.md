@@ -44,8 +44,8 @@ Catalogue: **33 unique entries** (including reference and community resources).
   *Beta · USB softmod · checked 2026-12-29.*
 - **[FamiOS](https://www.radicadesign.com/famios/thea1200/)** — Modern AmigaOS 3.2 desktop with integrated applications, package management, RTG, OpenGL, USB MIDI and networking. Uses Pandory1200 without modifying stock firmware. Windows installer requires user-provided AmigaOS and Picasso96. Beta 0.5b tested on firmware 1.0. 
   *Beta · USB softmod · checked 2026-12-29.*
-- **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented. 
-  *Beta · USB softmod · checked 2026-12-28.*
+- **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats, WHDLoad and CD32 images, the game lists of AmigaVision and AGS, 17 other systems, artwork, filtering and four save slots per game. Closed source, free download without games or commercial ROMs. Version 0.9.2 was tested by the author on one machine with firmware 1.0.5. Two players at the same time in an Amiga game is not supported yet. 
+  *Beta · USB softmod · checked 2026-12-30.*
 - **[Pandory1200](https://teampandory.itch.io/pandory1200)** — Removable USB softmod with RetroArch, newer Amiberry builds, Linux desktop, standalone emulators and network adapters. 
   *Available · USB softmod · checked 2026-12-28.*
 
@@ -56,8 +56,8 @@ Catalogue: **33 unique entries** (including reference and community resources).
   *Beta · USB softmod · checked 2026-12-29.*
 - **[Amiga Rocket Launcher](https://github.com/benb-creator/AmigaRocketLauncher)** — Rust desktop launcher and USB preparation tool; an Amiga-side version targets THEA1200 Workbench. Real THEA1200 hardware testing is still pending. 
   *In development · USB configuration · checked 2026-12-28.*
-- **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented. 
-  *Beta · USB softmod · checked 2026-12-28.*
+- **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats, WHDLoad and CD32 images, the game lists of AmigaVision and AGS, 17 other systems, artwork, filtering and four save slots per game. Closed source, free download without games or commercial ROMs. Version 0.9.2 was tested by the author on one machine with firmware 1.0.5. Two players at the same time in an Amiga game is not supported yet. 
+  *Beta · USB softmod · checked 2026-12-30.*
 - **[OverBerry](https://github.com/jattree/overberry)** — Replacement OS and bootloader with 64-bit Amiberry, a game library, per-title settings, save states and rewind. No public release yet. 
   *In development · Internal flash · checked 2026-12-28.*
 
